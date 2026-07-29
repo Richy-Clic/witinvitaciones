@@ -9,6 +9,7 @@ export const siteConfig = {
       'Hola, me interesa crear una invitación digital con Witinvitaciones. ¿Me pueden dar más información?',
   },
   email: 'creativo@witinvitaciones.com',
+  websiteUrl: 'https://witinvitaciones.com',
   social: {
     instagram: 'https://instagram.com/witinvitaciones',
     facebook: 'https://facebook.com/witinvitaciones',

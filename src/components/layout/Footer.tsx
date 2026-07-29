@@ -11,6 +11,7 @@ import {
   VStack,
 } from '@chakra-ui/react'
 import { FaFacebook, FaInstagram, FaTiktok } from 'react-icons/fa'
+import { Link as RouterLink } from 'react-router-dom'
 import { siteConfig } from '../../data/siteConfig'
 
 const socialIcons = [
@@ -102,11 +103,14 @@ export function Footer() {
             © {year} {siteConfig.name}. Todos los derechos reservados.
           </Text>
           <HStack spacing={6} fontSize="sm">
-            <Link href="#" _hover={{ color: 'gold.300' }}>
+            <Link as={RouterLink} to="/privacidad" _hover={{ color: 'gold.300' }}>
               Privacidad
             </Link>
-            <Link href="#" _hover={{ color: 'gold.300' }}>
+            <Link as={RouterLink} to="/terminos" _hover={{ color: 'gold.300' }}>
               Términos
+            </Link>
+            <Link href={`mailto:${siteConfig.email}`} _hover={{ color: 'gold.300' }}>
+              Contacto
             </Link>
           </HStack>
         </Flex>
